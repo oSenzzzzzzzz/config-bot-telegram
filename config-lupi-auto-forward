@@ -65,6 +65,11 @@
             "title": "Jeritan Juvana",
             "dest_chat": "",
             "dest_topic_id": 1691
+        },
+        {
+            "title": "Menantu Tanpa Reda",
+            "dest_chat": "",
+            "dest_topic_id": 1449
         }
     ]
 }
